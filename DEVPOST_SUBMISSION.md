@@ -2,7 +2,7 @@
 
 - **Project Name:** VeriPulse AI
 - **Tagline (Elevator Pitch):** Autonomous 4-agent supply-chain due-diligence SaaS & MCP server that audits GitHub repos, grounds CVEs in Google OSV.dev, and synthesizes unified remediation patches.
-- **Live URL ("Try It Out"):** https://veripulse-ai.vercel.app
+- **Live URL ("Try It Out"):** https://veripulse-ai-five.vercel.app
 - **GitHub Repository:** https://github.com/TranDuy-eth/veripulse-ai
 - **Demo Video File:** `demo/veripulse-demo.mp4`
 - **Built With Tags:** `next.js`, `typescript`, `react`, `tailwindcss`, `google-osv`, `model-context-protocol`, `multi-agent-systems`, `gemini-api`, `vercel`
