@@ -1,5 +1,9 @@
 # VeriPulse AI · Autonomous Multi-Agent Supply-Chain Due-Diligence SaaS
 
+[![CI](https://github.com/TranDuy-eth/veripulse-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/TranDuy-eth/veripulse-ai/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+**For judges:** [Judge guide (`JUDGES.md`)](JUDGES.md) · [Live app](https://veripulse-ai-five.vercel.app)
+
 Built for **Zyrelyx Global AI Hackathon** (Dec 1 – Dec 7, 2026).
 
 VeriPulse AI is an autonomous **Multi-Agent Orchestration SaaS & MCP Server** that audits open-source GitHub repositories and software dependency manifests (`package.json` / `requirements.txt`), grounds every vulnerability finding against Google's **OSV.dev** database, and synthesizes minimal unified diff remediation patches in real time.
